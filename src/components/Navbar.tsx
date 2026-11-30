@@ -20,11 +20,11 @@ export default function Navbar() {
   return (
     <>
       <header
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
+        className={`fixed top-14 sm:top-10 left-0 right-0 z-50 transition-all duration-500 ${
           isScrolled
             ? "bg-bg/90 backdrop-blur-md border-b border-border"
             : "bg-transparent"
-        } ${isVisible ? "translate-y-0" : "-translate-y-full"}`}
+        } ${isVisible ? "translate-y-0" : "-translate-y-[calc(100%+3.5rem)]"}`}
       >
         <nav className="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between" style={{ textShadow: isScrolled ? 'none' : '0 1px 8px rgba(0,0,0,0.8)' }}>
           <a href="#" className="font-display text-xl tracking-wide text-white">
